@@ -121,7 +121,12 @@ const Navbar = () => {
                   <div className="text-[10px] uppercase tracking-[0.3em] text-gold">Tour & Travels</div>
                 </div>
               </Link>
-              <button onClick={() => setOpen(false)} aria-label="Close menu" className="p-2 text-snow hover:text-gold transition-colors">
+              <button
+                onClick={() => setOpen(false)}
+                aria-label="Close menu"
+                className="p-2 bg-transparent border-0 text-snow hover:text-gold active:text-gold transition-colors outline-none focus:outline-none"
+                style={{ WebkitTapHighlightColor: 'transparent', WebkitAppearance: 'none' }}
+              >
                 <X className="w-7 h-7" />
               </button>
             </div>
