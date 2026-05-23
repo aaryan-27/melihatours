@@ -6,6 +6,7 @@ import PageHero from '../components/PageHero';
 import PackageCard from '../components/PackageCard';
 import { packages, categories } from '../data/packages';
 import CTABanner from '../sections/CTABanner';
+import { asset } from '../utils/asset';
 
 const iconMap = { Compass, Heart, Crown, Users, Tag, Mountain };
 
@@ -34,7 +35,7 @@ const Packages = () => {
         eyebrow="All Journeys"
         title="Find the Kashmir trip of your dreams"
         subtitle="Filter by mood, budget or moment. Every package is fully customizable — just say the word."
-        image="/1.jpeg"
+        image={asset('/1.jpeg')}
       />
 
       <section className="section-padding">

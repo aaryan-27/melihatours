@@ -7,6 +7,7 @@ import PackageCard from '../components/PackageCard';
 import InquiryForm from '../components/InquiryForm';
 import { getPackagesByCategory } from '../data/packages';
 import CTABanner from '../sections/CTABanner';
+import { asset } from '../utils/asset';
 
 const benefits = [
   { icon: ShieldCheck, title: '100% Safe Travel', text: 'Verified vehicles, vetted drivers and 24/7 ground support.' },
@@ -26,7 +27,7 @@ const Family = () => {
         eyebrow="Family Trips"
         title="Memories you'll talk about for years"
         subtitle="From toddlers to grandparents — comfortable, safe and joyful trips made for the whole family."
-        image="/10.jpeg"
+        image={asset('/10.jpeg')}
       />
 
       <section className="section-padding">
@@ -66,7 +67,7 @@ const Family = () => {
         <div className="container-luxury grid lg:grid-cols-2 gap-12 items-center">
           <InquiryForm title="Plan Our Family Trip" />
           <motion.div initial={{ opacity: 0, x: 30 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true }} className="relative aspect-[4/5] rounded-3xl overflow-hidden">
-            <img src="/10.jpeg" alt="" className="w-full h-full object-cover" />
+            <img src={asset('/10.jpeg')} alt="" className="w-full h-full object-cover" />
             <div className="absolute inset-0 bg-gradient-to-t from-primary/80 to-transparent" />
           </motion.div>
         </div>

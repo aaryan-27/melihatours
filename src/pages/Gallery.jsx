@@ -4,6 +4,7 @@ import { X, ChevronLeft, ChevronRight } from 'lucide-react';
 import SEO from '../components/SEO';
 import PageHero from '../components/PageHero';
 import { galleryImages, galleryCategories } from '../data/gallery';
+import { asset } from '../utils/asset';
 
 const Gallery = () => {
   const [active, setActive] = useState('all');
@@ -26,7 +27,7 @@ const Gallery = () => {
         eyebrow="Gallery"
         title="A visual diary of Kashmir"
         subtitle="Through the lens of locals and travelers — every shade, every season, every story."
-        image="/1.jpeg"
+        image={asset('/1.jpeg')}
         height="short"
       />
 

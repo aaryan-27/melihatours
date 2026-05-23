@@ -8,6 +8,7 @@ import { getPackagesByCategory } from '../data/packages';
 import CTABanner from '../sections/CTABanner';
 import { Link } from 'react-router-dom';
 import { ArrowRight } from 'lucide-react';
+import { asset } from '../utils/asset';
 
 const offerings = [
   { icon: BedDouble, title: '5★ Resort Stays', text: 'Khyber, Vivanta, The Lalit Grand Palace and beyond.' },
@@ -25,7 +26,7 @@ const Luxury = () => {
       <SEO title="Luxury Kashmir Tours" path="/luxury" description="Bespoke luxury Kashmir vacations — 5 star resorts, heritage houseboats, helicopter transfers and private guides." />
 
       <section className="relative h-[80vh] min-h-[560px] overflow-hidden flex items-end">
-        <img src="/1.jpeg" alt="" className="absolute inset-0 w-full h-full object-cover animate-slow-zoom" />
+        <img src={asset('/1.jpeg')} alt="" className="absolute inset-0 w-full h-full object-cover animate-slow-zoom" />
         <div className="absolute inset-0 bg-gradient-to-b from-primary/30 via-primary/30 to-primary" />
         <div className="absolute inset-0 bg-[radial-gradient(circle_at_bottom_right,rgba(212,175,55,0.3),transparent_50%)]" />
         <div className="container-luxury relative z-10 pb-20">

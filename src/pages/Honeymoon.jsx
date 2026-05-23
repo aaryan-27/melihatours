@@ -7,6 +7,7 @@ import PackageCard from '../components/PackageCard';
 import InquiryForm from '../components/InquiryForm';
 import { getPackagesByCategory } from '../data/packages';
 import CTABanner from '../sections/CTABanner';
+import { asset } from '../utils/asset';
 
 const experiences = [
   { icon: Wine, title: 'Candlelight Dinner', text: 'A private candlelit dinner on a houseboat or beneath the deodars.' },
@@ -26,7 +27,7 @@ const Honeymoon = () => {
         eyebrow="Honeymoon Tours"
         title="Begin forever in the valley of love"
         subtitle="Soft snow, golden sunsets, candlelit suites and a thousand little moments to make your own."
-        image="/8.jpeg"
+        image={asset('/8.jpeg')}
       />
 
       <section className="section-padding">
@@ -66,7 +67,7 @@ const Honeymoon = () => {
       <section className="section-padding">
         <div className="container-luxury grid lg:grid-cols-2 gap-12 items-center">
           <motion.div initial={{ opacity: 0, x: -30 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true }} className="relative aspect-[4/5] rounded-3xl overflow-hidden">
-            <img src="/7.jpeg" alt="" className="w-full h-full object-cover" />
+            <img src={asset('/7.jpeg')} alt="" className="w-full h-full object-cover" />
             <div className="absolute inset-0 bg-gradient-to-t from-primary/80 to-transparent" />
             <motion.div animate={{ y: [0, -8, 0] }} transition={{ duration: 3, repeat: Infinity }} className="absolute top-8 right-8 w-16 h-16 rounded-full bg-pink-500/30 backdrop-blur-xl grid place-items-center">
               <Heart className="w-7 h-7 text-pink-200 fill-pink-300" />

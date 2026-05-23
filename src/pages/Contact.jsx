@@ -4,6 +4,7 @@ import SEO from '../components/SEO';
 import PageHero from '../components/PageHero';
 import InquiryForm from '../components/InquiryForm';
 import { BRAND, quickWhatsApp, callNow } from '../utils/whatsapp';
+import { asset } from '../utils/asset';
 
 const Contact = () => {
   return (
@@ -13,7 +14,7 @@ const Contact = () => {
         eyebrow="Get in Touch"
         title="Let's plan your Kashmir story"
         subtitle="Call, chat or write — we reply within minutes during working hours, and within a few during sleep."
-        image="/10.jpeg"
+        image={asset('/10.jpeg')}
         height="short"
       />
 
@@ -86,10 +87,10 @@ const Contact = () => {
             <div className="card-luxury p-6">
               <div className="text-[10px] uppercase tracking-[0.2em] text-gold mb-4">Follow Us</div>
               <div className="flex gap-3">
-                <a href={BRAND.instagram} target="_blank" rel="noopener noreferrer" className="flex-1 inline-flex items-center justify-center gap-2 py-3 rounded-lg bg-white/5 border border-white/10 hover:border-gold/40 hover:bg-gold/10 transition-all text-sm text-snow">
+                <a href={BRAND.instagram} target="_blank" rel="noopener noreferrer" className="flex-1 inline-flex items-center justify-center gap-2 py-3 rounded-lg bg-secondary/60 border border-white/10 hover:border-gold/40 hover:bg-gold/10 transition-all text-sm text-snow">
                   <Instagram className="w-4 h-4 text-gold" /> Meliha
                 </a>
-                <a href={BRAND.instagramFounder} target="_blank" rel="noopener noreferrer" className="flex-1 inline-flex items-center justify-center gap-2 py-3 rounded-lg bg-white/5 border border-white/10 hover:border-gold/40 hover:bg-gold/10 transition-all text-sm text-snow">
+                <a href={BRAND.instagramFounder} target="_blank" rel="noopener noreferrer" className="flex-1 inline-flex items-center justify-center gap-2 py-3 rounded-lg bg-secondary/60 border border-white/10 hover:border-gold/40 hover:bg-gold/10 transition-all text-sm text-snow">
                   <Instagram className="w-4 h-4 text-gold" /> Mehraj
                 </a>
               </div>

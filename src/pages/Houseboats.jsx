@@ -7,6 +7,7 @@ import InquiryForm from '../components/InquiryForm';
 import { houseboats } from '../data/houseboats';
 import { quickWhatsApp } from '../utils/whatsapp';
 import CTABanner from '../sections/CTABanner';
+import { asset } from '../utils/asset';
 
 const amenities = [
   { icon: Anchor, label: 'Private Dock' },
@@ -26,7 +27,7 @@ const Houseboats = () => {
         eyebrow="Houseboats"
         title="Sleep on water, wake in a postcard"
         subtitle="A floating Kashmir tradition — heritage suites carved from walnut, lit by brass lanterns, perfumed by saffron."
-        image="/7.jpeg"
+        image={asset('/7.jpeg')}
       />
 
       <section className="section-padding">

@@ -3,6 +3,7 @@ import { useRef } from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowRight, MessageCircle, ShieldCheck, Star, MapPin, Users } from 'lucide-react';
 import { quickWhatsApp } from '../utils/whatsapp';
+import { asset } from '../utils/asset';
 
 const destinations = ['Srinagar', 'Gulmarg', 'Pahalgam', 'Sonmarg', 'Doodhpathri'];
 
@@ -17,7 +18,7 @@ const Hero = () => {
     <section ref={ref} className="relative h-[100svh] min-h-[640px] overflow-hidden">
       <motion.div style={{ y: yImage }} className="absolute inset-0 -top-10 -bottom-10">
         <img
-          src="/1.jpeg"
+          src={asset('/1.jpeg')}
           alt="Snowy Kashmir mountains"
           className="w-full h-full object-cover animate-slow-zoom"
         />

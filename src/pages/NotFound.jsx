@@ -2,13 +2,14 @@ import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { ArrowLeft, Home, Compass } from 'lucide-react';
 import SEO from '../components/SEO';
+import { asset } from '../utils/asset';
 
 const NotFound = () => {
   return (
     <>
       <SEO title="Page Not Found" path="/404" />
       <section className="min-h-[100vh] grid place-items-center relative overflow-hidden pt-24 pb-32">
-        <img src="/1.jpeg" alt="" className="absolute inset-0 w-full h-full object-cover opacity-30" />
+        <img src={asset('/1.jpeg')} alt="" className="absolute inset-0 w-full h-full object-cover opacity-30" />
         <div className="absolute inset-0 bg-gradient-to-b from-primary via-primary/80 to-primary" />
         <div className="container-luxury relative z-10 text-center">
           <motion.div initial={{ opacity: 0, y: 30 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.7 }}>

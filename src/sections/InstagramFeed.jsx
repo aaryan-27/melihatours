@@ -2,16 +2,17 @@ import { motion } from 'framer-motion';
 import { Instagram, ArrowUpRight, Heart, MessageCircle as Comment } from 'lucide-react';
 import { BRAND } from '../utils/whatsapp';
 import SectionTitle from '../components/SectionTitle';
+import { asset } from '../utils/asset';
 
 const posts = [
-  { src: '/1.jpeg', likes: '2.4k', comments: 48 },
-  { src: '/5.jpeg', likes: '1.9k', comments: 31 },
-  { src: '/6.jpeg', likes: '3.1k', comments: 62 },
-  { src: '/8.jpeg', likes: '4.2k', comments: 91 },
-  { src: '/10.jpeg', likes: '1.7k', comments: 25 },
-  { src: '/11.jpeg', likes: '1.5k', comments: 19 },
-  { src: '/14.jpeg', likes: '2.8k', comments: 54 },
-  { src: '/17.jpeg', likes: '1.2k', comments: 16 },
+  { src: asset('/1.jpeg'), likes: '2.4k', comments: 48 },
+  { src: asset('/5.jpeg'), likes: '1.9k', comments: 31 },
+  { src: asset('/6.jpeg'), likes: '3.1k', comments: 62 },
+  { src: asset('/8.jpeg'), likes: '4.2k', comments: 91 },
+  { src: asset('/10.jpeg'), likes: '1.7k', comments: 25 },
+  { src: asset('/11.jpeg'), likes: '1.5k', comments: 19 },
+  { src: asset('/14.jpeg'), likes: '2.8k', comments: 54 },
+  { src: asset('/17.jpeg'), likes: '1.2k', comments: 16 },
 ];
 
 const InstagramFeed = () => {

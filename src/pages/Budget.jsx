@@ -7,6 +7,7 @@ import PackageCard from '../components/PackageCard';
 import InquiryForm from '../components/InquiryForm';
 import { getPackagesByCategory } from '../data/packages';
 import CTABanner from '../sections/CTABanner';
+import { asset } from '../utils/asset';
 
 const promises = [
   { icon: Tag, title: 'Transparent Pricing', text: 'Every rupee accounted for. No hidden fees, ever.' },
@@ -26,7 +27,7 @@ const Budget = () => {
         eyebrow="Budget Tours"
         title="Beautiful Kashmir. Honest Prices."
         subtitle="A premium experience doesn't always need a premium price. These trips are built for travelers who want every rupee to work."
-        image="/11.jpeg"
+        image={asset('/11.jpeg')}
       />
 
       <section className="section-padding">
@@ -65,7 +66,7 @@ const Budget = () => {
       <section className="section-padding">
         <div className="container-luxury grid lg:grid-cols-2 gap-12 items-center">
           <motion.div initial={{ opacity: 0, x: -30 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true }} className="relative aspect-[4/5] rounded-3xl overflow-hidden">
-            <img src="/11.jpeg" alt="" className="w-full h-full object-cover" />
+            <img src={asset('/11.jpeg')} alt="" className="w-full h-full object-cover" />
             <div className="absolute inset-0 bg-gradient-to-t from-primary/80 to-transparent" />
           </motion.div>
           <InquiryForm title="Plan My Budget Trip" />

@@ -2,6 +2,7 @@ import { motion } from 'framer-motion';
 import { Link } from 'react-router-dom';
 import { Check, ArrowRight, Anchor, Wifi, Coffee, Heart } from 'lucide-react';
 import SectionTitle from '../components/SectionTitle';
+import { asset } from '../utils/asset';
 
 const amenities = [
   { icon: Anchor, label: 'Private Dock' },
@@ -14,7 +15,7 @@ const HouseboatShowcase = () => {
   return (
     <section className="section-padding relative overflow-hidden">
       <div className="absolute inset-0 -z-10">
-        <img src="/7.jpeg" alt="" className="w-full h-full object-cover opacity-20" />
+        <img src={asset('/7.jpeg')} alt="" className="w-full h-full object-cover opacity-20" />
         <div className="absolute inset-0 bg-gradient-to-b from-primary via-primary/80 to-primary" />
       </div>
       <div className="container-luxury">
@@ -65,7 +66,7 @@ const HouseboatShowcase = () => {
               transition={{ duration: 0.9 }}
               className="relative aspect-[4/5] rounded-3xl overflow-hidden"
             >
-              <img src="/7.jpeg" alt="Luxury houseboat" className="absolute inset-0 w-full h-full object-cover" />
+              <img src={asset('/7.jpeg')} alt="Luxury houseboat" className="absolute inset-0 w-full h-full object-cover" />
               <div className="absolute inset-0 bg-gradient-to-t from-primary/90 via-transparent to-transparent" />
               <div className="absolute inset-0 shimmer-overlay pointer-events-none" />
               <div className="absolute bottom-6 left-6 right-6 glass rounded-2xl p-5">
@@ -82,7 +83,7 @@ const HouseboatShowcase = () => {
               transition={{ delay: 0.3 }}
               className="hidden md:block absolute -bottom-8 -left-12 w-56 aspect-square rounded-3xl overflow-hidden border-4 border-primary shadow-luxury"
             >
-              <img src="/19.jpeg" alt="" className="w-full h-full object-cover" />
+              <img src={asset('/19.jpeg')} alt="" className="w-full h-full object-cover" />
             </motion.div>
 
             <motion.div
@@ -90,7 +91,7 @@ const HouseboatShowcase = () => {
               transition={{ duration: 4, repeat: Infinity }}
               className="hidden md:block absolute -top-4 -right-4 w-40 aspect-square rounded-2xl overflow-hidden border-4 border-primary shadow-luxury"
             >
-              <img src="/8.jpeg" alt="" className="w-full h-full object-cover" />
+              <img src={asset('/8.jpeg')} alt="" className="w-full h-full object-cover" />
             </motion.div>
           </div>
 
@@ -102,7 +103,7 @@ const HouseboatShowcase = () => {
               transition={{ duration: 0.6 }}
               className="aspect-square rounded-2xl overflow-hidden border-2 border-primary shadow-luxury"
             >
-              <img src="/19.jpeg" alt="Houseboat detail" className="w-full h-full object-cover" />
+              <img src={asset('/19.jpeg')} alt="Houseboat detail" className="w-full h-full object-cover" />
             </motion.div>
             <motion.div
               initial={{ opacity: 0, y: 20 }}
@@ -111,7 +112,7 @@ const HouseboatShowcase = () => {
               transition={{ duration: 0.6, delay: 0.1 }}
               className="aspect-square rounded-2xl overflow-hidden border-2 border-primary shadow-luxury"
             >
-              <img src="/8.jpeg" alt="Romantic shikara" className="w-full h-full object-cover" />
+              <img src={asset('/8.jpeg')} alt="Romantic shikara" className="w-full h-full object-cover" />
             </motion.div>
           </div>
         </div>

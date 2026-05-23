@@ -90,7 +90,8 @@
     @apply relative overflow-hidden rounded-2xl glass-dark transition-all duration-500 hover:border-gold/40 hover:shadow-luxury;
   }
   .input-luxury {
-    @apply w-full bg-white/5 border border-white/10 rounded-lg px-4 py-3 text-snow placeholder:text-softgray/60 focus:outline-none focus:border-gold/60 focus:bg-white/10 transition-all duration-300;
+    @apply w-full bg-secondary/60 border border-white/10 rounded-lg px-4 py-3 text-snow placeholder:text-softgray/60 focus:outline-none focus:border-gold/60 focus:bg-secondary/80 transition-all duration-300;
+    color-scheme: dark;
   }
   .label-luxury {
     @apply block text-xs uppercase tracking-[0.2em] text-gold/90 mb-2 font-medium;

@@ -1,6 +1,7 @@
 import { motion } from 'framer-motion';
 import { Phone, MessageCircle } from 'lucide-react';
 import { quickWhatsApp, callNow } from '../utils/whatsapp';
+import { asset } from '../utils/asset';
 
 const CTABanner = () => {
   return (
@@ -13,7 +14,7 @@ const CTABanner = () => {
           transition={{ duration: 0.8 }}
           className="relative rounded-[2rem] overflow-hidden"
         >
-          <img src="/10.jpeg" alt="" className="absolute inset-0 w-full h-full object-cover" />
+          <img src={asset('/10.jpeg')} alt="" className="absolute inset-0 w-full h-full object-cover" />
           <div className="absolute inset-0 bg-gradient-to-r from-primary via-primary/85 to-primary/40" />
           <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(212,175,55,0.2),transparent_50%)]" />
           <div className="absolute inset-0 shimmer-overlay opacity-40 pointer-events-none" />

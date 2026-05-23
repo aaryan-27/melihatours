@@ -5,6 +5,7 @@ import PageHero from '../components/PageHero';
 import SectionTitle from '../components/SectionTitle';
 import CTABanner from '../sections/CTABanner';
 import { BRAND } from '../utils/whatsapp';
+import { asset } from '../utils/asset';
 
 const timeline = [
   { year: '2018', title: 'A Houseboat, A Dream', text: 'Mehraj begins guiding travelers on his family\'s heritage houseboat in Dal Lake.' },
@@ -22,12 +23,12 @@ const trust = [
 ];
 
 const gallery = [
-  '/1.jpeg',
-  '/18.jpeg',
-  '/10.jpeg',
-  '/11.jpeg',
-  '/8.jpeg',
-  '/17.jpeg',
+  asset('/1.jpeg'),
+  asset('/18.jpeg'),
+  asset('/10.jpeg'),
+  asset('/11.jpeg'),
+  asset('/8.jpeg'),
+  asset('/17.jpeg'),
 ];
 
 const About = () => {
@@ -38,7 +39,7 @@ const About = () => {
         eyebrow="Our Story"
         title="Born in Kashmir. Crafted for the world."
         subtitle="A small Kashmiri family, a heritage houseboat, and a quiet promise to show travelers the valley we love."
-        image="/10.jpeg"
+        image={asset('/10.jpeg')}
       />
 
       <section className="section-padding">
@@ -46,7 +47,7 @@ const About = () => {
           <div className="lg:col-span-5">
             <div className="sticky top-32">
               <div className="relative aspect-[4/5] rounded-3xl overflow-hidden">
-                <img src="/18.jpeg" alt="Dal Lake" className="w-full h-full object-cover" />
+                <img src={asset('/18.jpeg')} alt="Dal Lake" className="w-full h-full object-cover" />
                 <div className="absolute inset-0 bg-gradient-to-t from-primary/60 to-transparent" />
                 <div className="absolute bottom-6 left-6 right-6 glass rounded-2xl p-5">
                   <Quote className="w-8 h-8 text-gold mb-2" />
@@ -144,7 +145,7 @@ const About = () => {
               viewport={{ once: true }}
               className="relative aspect-square rounded-3xl overflow-hidden"
             >
-              <img src="/13.jpeg" alt="Mehraj Wani" className="w-full h-full object-cover" />
+              <img src={asset('/13.jpeg')} alt="Mehraj Wani" className="w-full h-full object-cover" />
               <div className="absolute inset-0 bg-gradient-to-tr from-primary/70 to-transparent" />
               <div className="absolute bottom-6 left-6 glass-gold rounded-xl px-4 py-2 text-xs uppercase tracking-[0.2em] text-gold">Founder & Curator</div>
             </motion.div>
