@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/png" href="/logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+    <meta name="theme-color" content="#081120" />
+    <meta name="description" content="Meliha Tour & Travels — Premium Kashmir tour packages, luxury houseboats, honeymoon trips, family vacations, adventure tours and cab rentals. Local experts, customized itineraries." />
+    <meta name="keywords" content="Kashmir Tour Packages, Kashmir Honeymoon, Houseboat Booking, Srinagar, Gulmarg, Pahalgam, Sonmarg, Doodhpathri, Luxury Kashmir Tour, Meliha Tour and Travels" />
+    <meta property="og:title" content="Meliha Tour & Travels — Luxury Kashmir Tours" />
+    <meta property="og:description" content="Discover the beauty of Kashmir with curated luxury tours, romantic honeymoons, houseboats and unforgettable adventures." />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="/logo.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Meliha Tour & Travels — Luxury Kashmir Tours" />
+    <meta name="twitter:description" content="Discover the beauty of Kashmir with curated luxury tours, romantic honeymoons, houseboats and unforgettable adventures." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800;900&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+    <title>Meliha Tour & Travels — Luxury Kashmir Tours & Houseboats</title>
+    <script>
+      // Global image fallback — if any <img> fails to load, swap to a known-good asset.
+      // Prevents broken-image icons from ever appearing on the site.
+      (function () {
+        var FALLBACK = 'https://images.unsplash.com/photo-1605640840605-14ac1855827b?auto=format&fit=crop&w=1600&q=80';
+        document.addEventListener(
+          'error',
+          function (e) {
+            var t = e.target;
+            if (t && t.tagName === 'IMG' && !t.dataset.fallbackApplied) {
+              t.dataset.fallbackApplied = '1';
+              t.src = FALLBACK;
+            }
+          },
+          true
+        );
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

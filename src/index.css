@@ -1,0 +1,128 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  body {
+    @apply bg-primary text-snow font-body;
+    overflow-x: hidden;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display tracking-tight;
+  }
+  ::selection {
+    background: #D4AF37;
+    color: #081120;
+  }
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #081120;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: linear-gradient(180deg, #0E5E55, #D4AF37);
+    border-radius: 8px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #D4AF37;
+  }
+}
+
+@layer components {
+  .glass {
+    @apply backdrop-blur-xl bg-white/5 border border-white/10;
+  }
+  .glass-dark {
+    @apply backdrop-blur-xl bg-primary/60 border border-white/10;
+  }
+  .glass-gold {
+    @apply backdrop-blur-xl bg-gold/10 border border-gold/30;
+  }
+  .btn-primary {
+    @apply inline-flex items-center gap-2 px-7 py-3.5 rounded-full bg-gold-gradient text-primary font-semibold tracking-wide uppercase text-sm transition-all duration-300 hover:shadow-gold-glow hover:scale-105 active:scale-100;
+  }
+  .btn-outline {
+    @apply inline-flex items-center gap-2 px-7 py-3.5 rounded-full border border-gold/60 text-gold font-semibold tracking-wide uppercase text-sm transition-all duration-300 hover:bg-gold hover:text-primary hover:shadow-gold-glow;
+  }
+  .btn-ghost {
+    @apply inline-flex items-center gap-2 px-7 py-3.5 rounded-full glass text-snow font-medium transition-all duration-300 hover:bg-white/10 hover:border-white/30;
+  }
+  .heading-display {
+    @apply font-display text-5xl md:text-7xl lg:text-8xl leading-[1.05] tracking-tight;
+  }
+  .heading-xl {
+    @apply font-display text-4xl md:text-5xl lg:text-6xl leading-tight;
+  }
+  .heading-lg {
+    @apply font-display text-3xl md:text-4xl lg:text-5xl leading-tight;
+  }
+  .heading-md {
+    @apply font-display text-2xl md:text-3xl leading-snug;
+  }
+  .text-gold-gradient {
+    @apply bg-gold-gradient bg-clip-text text-transparent;
+  }
+  .section-padding {
+    @apply py-20 md:py-28 lg:py-32;
+  }
+  .container-luxury {
+    @apply max-w-7xl mx-auto px-5 md:px-8 lg:px-12;
+  }
+  .container-tight {
+    @apply max-w-6xl mx-auto px-5 md:px-8;
+  }
+  .gold-line {
+    @apply h-px w-16 bg-gold-gradient;
+  }
+  .shimmer-overlay {
+    background: linear-gradient(110deg, transparent 30%, rgba(212,175,55,0.15) 50%, transparent 70%);
+    background-size: 200% 100%;
+    animation: shimmer 2.5s linear infinite;
+  }
+  .card-luxury {
+    @apply relative overflow-hidden rounded-2xl glass-dark transition-all duration-500 hover:border-gold/40 hover:shadow-luxury;
+  }
+  .input-luxury {
+    @apply w-full bg-white/5 border border-white/10 rounded-lg px-4 py-3 text-snow placeholder:text-softgray/60 focus:outline-none focus:border-gold/60 focus:bg-white/10 transition-all duration-300;
+  }
+  .label-luxury {
+    @apply block text-xs uppercase tracking-[0.2em] text-gold/90 mb-2 font-medium;
+  }
+  .badge-gold {
+    @apply inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-gold/10 border border-gold/30 text-gold text-xs uppercase tracking-[0.2em] font-medium;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+  .mask-fade-b {
+    -webkit-mask-image: linear-gradient(180deg, #000 60%, transparent);
+    mask-image: linear-gradient(180deg, #000 60%, transparent);
+  }
+  .perspective {
+    perspective: 1200px;
+  }
+}
+
+/* Hide default Swiper navigation styles to use custom */
+.swiper-button-next, .swiper-button-prev {
+  color: #D4AF37 !important;
+}
+.swiper-pagination-bullet {
+  background: rgba(255,255,255,0.4) !important;
+}
+.swiper-pagination-bullet-active {
+  background: #D4AF37 !important;
+  width: 24px !important;
+  border-radius: 4px !important;
+  transition: all 0.3s ease;
+}
